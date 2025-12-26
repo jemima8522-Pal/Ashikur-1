@@ -1,0 +1,56 @@
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+  --font3: "Baloo Da 2", sans-serif;
+  --primarycolour: #fc0;
+  --textcolour: #353535;
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+h1 h2 h3 h4 h5 h6 ul ol p span{
+    margin: 0%;
+    padding: 0%;
+}
+
+ul ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+body{
+    font-family: var(--font-family);
+    color: var(--textcolour);
+}
+/*common css ends*/
+
+#mymenu ul li a{
+
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color:var(--textcolour);
+    padding: 18px 28px 5px ;
+    border-bottom: 1px solid transparent;
+}
+
+#mymenu ul li .active,
+#mymenu ul li a:hover{
+    border-color: var(--textcolour);
+}
+
+@media (min-width:320px) and (max-width:575px){
+
+    #mymenu ul li a{
+        border: none;
+    }
+    #mymenu ul li a:hover{
+        color: var(--primarycolour);
+    }
+}
